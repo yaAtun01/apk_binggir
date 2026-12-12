@@ -1,0 +1,9 @@
+{
+  "name": "Gravity — Belajar Bahasa",
+  "short_name": "Gravity",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07071a",
+  "theme_color": "#07071a",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
